@@ -1,0 +1,260 @@
+## Maps
+
+- 002a: Pirate Isle Village (Vyse's ship)
+- 002b: Pirate Isle Village (destroyed)
+- 002c: Pirate Isle Village
+- 002d: Pirate Isle Underground
+- 002e: Pirate Isle Underground (Little Jack)
+- 004a: Sailors' Island
+- 005a: Lower City Port
+- 005b: Lower City
+- 008a: Maramba
+- 008b: Maramba Port
+- 010a: Horteka
+- 010b: Horteka Wrecked Ship
+- 010c: Horteka Wrecked Ship (deserted)
+- 013a: Nasrad Port
+- 013b: Nasrad
+- 013c: Nasrad Market
+- 013d: Nasrad Port (destroyed)
+- 013e: Nasrad (destroyed)
+- 013f: Nasrad (fire)
+- 017a: Deserted Island
+- 017b: Crescent Isle Village (repaired)
+- 017c: Crescent Isle Meeting Room
+- 017d: Crescent Isle Underground
+- 017e: Crescent Isle Port
+- 017f: Crescent Isle Village
+- 017h: Crescent Isle Village (destroyed)
+- 017i: Crescent Isle Village (decorated, destroyed)
+- 018a: Esparanza
+- 018b: Esparanza Port
+- 019a: Yafutoma Port
+- 019b: Yafutoma
+- 019c: Yafutoma (boat)
+- 019d: Yafutoma Guest House
+- 020a: Tenkou Island
+- 020b: Tenkou Island Daigo House
+- 028a: Great Silver Shrine Entrance
+- 028b: Great Silver Shrine
+- 028c: Great Silver Shrine Elders Room
+- 028d: ???
+- 028e: Great Silver Shrine Bedroom
+- 028f: Great Silver Shrine Ramirez's Bedroom
+- 028g: Great Silver Shrine Bedroom
+- 032a: Albatross
+- 033a: Little Jack Bridge
+- 033b: Little Jack Engine Room
+- 034a: Delphinus Bridge
+- 034b: Delphinus
+- 034c: Delphinus Dinner Room
+- 034d: ???
+- 034e: ???
+- 034f: ???
+- 034g: Delphinus Bridge (damaged)
+- 034h: Delphinus (damaged)
+- 034i: Delphinus Dinner Room (damaged)
+- 035a: Delphinus Bridge (empty)
+- e035ag: Delphinus Bridge (empty)
+- 035b: Delphinus (damaged)
+- 035d: Delphinus Bridge (inside Dark Rift)
+- 035e: Delphinus (inside Dark Rift)
+- 035f: Delphinus Dinner Room (inside Dark Rift)
+- 035g: Delphinus Prototype Bridge
+- 035h: Delphinus Prototype
+- 035i: Delphinus Prototype Dinner Room
+- 090a: Game Over (weapons)
+- 098a: ???
+- 099a: World Map
+- 099b: World Map
+- 099c: World Map
+- 099d: World Map
+- 099e: World Map
+- 099f: World Map
+- 099g: World Map
+- 099h: World Map
+- 099i: World Map
+- 099j: World Map
+- 099k: World Map
+- 099l: World Map
+- 099m: World Map
+- 099o: World Map
+- 099p: World Map
+- 099q: World Map
+- 101b: Valuan Battleship
+- 101c: Valuan Battleship Hatch Room
+- 103a: Shrine Island Landing
+- 103b: Shrine Island
+- 103c: Shrine Island Walkway
+- 106a: Catacombs
+- 106b: ???
+- 106c: Catacombs Meeting Room
+- 107a: Upper City Plaza
+- 107d: Valua Train
+- 107e: Valua Train Compartment
+- 109a: Pyrynn Entrance (complete)
+- 109b: Pyrynn Walkway
+- 109c: Pyrynn Walkway
+- 109d: Pyrynn Magma Walkway
+- 109e: Pyrynn Rokwyrm Room
+- 109g: Pyrynn Entrance (truncated)
+- 111a: Moon Stone Mtn. Entrance
+- 111b: Moon Stone Mtn. Tunnel
+- 111c: Moon Stone Mtn. Tunnel
+- 111d: Moon Stone Mtn. Tunnel
+- 112a: Rixis Entrance
+- 112b: Rixis
+- 112c: Rixis Outside Temple
+- 115a: Daccat's Island Entrance
+- 115b: Daccat's Island
+- 115c: Daccat's Island Treasure Room
+- 116a: Grand Fortress Jail
+- 116b: Grand Fortress Cannon Room
+- 116c: Grand Fortress Outside
+- 116d: Grand Fortress Hall
+- 116e: Grand Fortress Inside
+- 116f: Grand Fortress Delphinus
+- 116g: Grand Fortress Gate
+- 116h: Grand Fortress Hall
+- 121a: Mount Kazai Entrance
+- 121b: Mount Kazai
+- 121c: Mount Kazai Ice Cavern
+- 121d: Mount Kazai Lake
+- 121e: ???
+- 122a: Dark Rift
+- 122b: Robinson's Ship
+- 123a: Glacia Entrance
+- 123b: Glacia Inside
+- 123c: Glacia Rhaknam Room
+- 123d: Glacia Guardian Stone Room
+- 125a: Maw of Tartas
+- 125b: Maw of Tartas (Yeligar's room empty)
+- 125c: Maw of Tartas Surface
+- 125d: Maw of Tartas (Yeligar's room)
+- 126a: Dangral Island Air Duct
+- 126b: Dangral Island Tunnel
+- 126c: Dangral Island Port
+- 126d: Dangral Island Collapsing Rails
+- 126e: Dangral Below the Clouds
+- 126f: ???
+- 127a: The Vortex
+- 127b: The Vortex Inside
+- 130a: Galcian's Ship Entrance
+- 130b: Galcian's Ship Engine
+- 130c: ???
+- 130d: Cutscene (Galcian defeated)
+- 131a: Shrine Island Landing (Soltis)
+- 131c: Shrine Island Maze
+- 131d: ???
+- 131e: ???
+- 131f: ???
+- 131g: ???
+- 131h: Soltis
+- 131i: Soltis Zelos Room
+- 199F: Game Over (Little Jack)
+- 200a: Cutscene (Valuan Battleship)
+- 201a: Introduction
+- 202a: ???
+- 203a: ???
+- 204a: ???
+- 205a: ???
+- 208a: ???
+- 209a: ???
+- 213a: ???
+- 215a: ???
+- 216a: ???
+- 219a: ???
+- 220a: ???
+- 222a: ???
+- 230a: ???
+- 232a: ???
+- 235a: King's Hideout
+- 236a: Gordo's Bistro
+- 237a: Ilchymis' Island
+- 238a: Ryu-kan's Island
+- 239a: Hamachou Island
+- 240a: ???
+- 241a: ???
+- 242a: ???
+- 243a: ???
+- 244a: ???
+- 246a: Cutscene (Yeligar defeated)
+- 247a: ???
+- 249a: ???
+- 250a: Cutscene (Ramirez defeated)
+- 251a: ???
+- 253a: ???
+- 260a: Doc's Ship
+- 292a: ???
+- 297a: Title Demo
+- 298a: Epilogue
+- 299a: Title Screen
+- 355A: ???
+- 398A: ???
+- 500a: Ship Battle (The Blackbeard)
+- 501a: Ship Battle (Valuan Cruiser)
+- 503a: Ship Battle (Black Pirates)
+- 504a: Ship Battle (Valuan Gunboat)
+- 506a: Ship Battle (Recumen)
+- 507a: Ship Battle (Lynx)
+- 509a: Ship Battle (Chameleon)
+- 510a: Ship Battle (Valuan Gunboat)
+- 513a: Ship Battle (Roc)
+- 514a: Ship Battle (Chameleon)
+- 515a: Ship Battle (Grendel)
+- 518a: Ship Battle (Valuan Gunboat)
+- 519a: Ship Battle (Fortress Gate)
+- 520a: Ship Battle (Gregorio Cruiser)
+- 521a: Ship Battle (Gregorio Gunboat)
+- 522a: Ship Battle (Auriga)
+- 523a: Ship Battle (Obispo)
+- 524a: Ship Battle (Anguila)
+- 525a: Ship Battle (Tenkou Spellship)
+- 527a: Ship Battle (Giant Looper)
+- 530a: Ship Battle (Draco)
+- 531a: Ship Battle (Bluheim)
+- 532a: Ship Battle (Alania)
+- 535a: Ship Battle (Yeligar)
+- 537a: Ship Battle (Raja)
+- 538a: Ship Battle (Raja Embla)
+- 540a: Ship Battle (Chameleon)
+- 541a: Ship Battle (Chameleon)
+- 542a: Ship Battle (Valuan Gunboat)
+- 543a: Ship Battle (Valuan Mage Ship)
+- 544a: Ship Battle (Galcian's Elite)
+- 545a: Ship Battle (Hydra)
+- 547a: Ship Battle (Zelos)
+- 550a: Ship Battle (Black Pirates)
+- 551a: Ship Battle (Black Pirates)
+- 552a: Ship Battle (Black Pirates)
+- 553a: Ship Battle (Valuan Spellship)
+- 554a: Ship Battle (Valuan Warship)
+- 555a: Ship Battle (Valuan Spellship)
+- 556a: Ship Battle (Valuan Phantom)
+- 557a: Ship Battle (Valuan Gunboat)
+- 558a: Ship Battle (Valuan Gunboat)
+- 559a: Ship Battle (Spell Pirates)
+- 560a: Ship Battle (Valuan Spellship)
+- 561a: Ship Battle (???)
+- 562a: Ship Battle (Valuan Gunboat)
+- 563a: Ship Battle (Valuan Mage Ship)
+- 564a: Ship Battle (Valuan Spellship)
+- 565a: Ship Battle (Spell Pirates)
+- 566a: Ship Battle (Valuan Spectre)
+- 567a: Ship Battle (Valuan Destroyer)
+- 568a: Ship Battle (Spell Pirates)
+- 569a: Ship Battle (Valuan Mage Ship)
+- 570a: Ship Battle (Valuan Warship)
+- 571a: Ship Battle (Valuan Spellship)
+- 572a: Ship Battle (Spell Pirates)
+- 573a: Ship Battle (The Blackbeard)
+- 574a: Ship Battle (Valuan Destroyer)
+- 575a: Ship Battle (Valuan Spectre)
+- 576a: Ship Battle (Roc)
+- 577a: Ship Battle (Obispo)
+- 578a: Ship Battle (Giant Looper)
+- 579a: Ship Battle (Alania)
+- 580a: Ship Battle (Gadianos)
+- 581a: Ship Battle (Gaditaos)
+- 582a: Ship Battle (Gadianos)
+- 583a: Ship Battle (Gadianos)
