@@ -10,7 +10,7 @@ This page lists the tools used to make this project:
 
 ## Tests
 
-- Jest
+- Playwright
 - Puppeteer
 
 ## Debug
